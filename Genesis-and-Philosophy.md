@@ -14,7 +14,7 @@ This document reconstructs the logical-deductive path that led to the **definiti
 
 **The Starting Point:**
 The research began with a pragmatic observation in the field of *Systems Programming*: the use of JSON as a storage format in in-memory databases (like Redis) is intrinsically inefficient for high-performance data science.
-By analyzing **RedisJSON**, we observed that saving tree structures (pointers) and the redundant repetition of keys (e.g., string `"timestamp"` repeated millions of times) waste RAM and CPU cycles for parsing ($O(n)$).
+By analyzing **RedisJSON**, we observed that saving tree structures (pointers) and the redundant repetition of keys (e.g., string `"timestamp"` repeated millions of times) waste RAM and CPU cycles for parsing (  $O(n)$  ).
 
 **The Evolution (T0xN-A and T0xN-B):**
 We hypothesized a paradigm shift: treating data not as text, but as a typed binary structure.
