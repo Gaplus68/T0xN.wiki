@@ -52,6 +52,10 @@ We refined the concept of "Anomaly." Instead of discarding data that fits no arc
 *   The system is designed to protect it, isolate it, and maintain it in high fidelity ("Raw"), assuming it contains critical information that the mass of standard data ignores.
 *   In our vision, this transforms the database into an **Active Sentinel**.
 
+**The Risk of Toxicity (Security Implication)**
+By prioritizing the anomaly, we risk creating a system susceptible to Dissent Flooding. An attacker could inject random noise to saturate the high-priority storage.
+To counter this, we theorize a "Cognitive Immune System" within the Dream module: a filter that distinguishes between structured dissent (potential insight) and entropy (noise/attack), creating a safe "Quarantine" for high-value outliers.
+
 **🔬 References for Future Development (T0xN-D):**
 *   *Algorithms:* **[FAISS](https://github.com/facebookresearch/faiss)**.
 *   *Symbolic AI:* **[PySR](https://github.com/MilesCranmer/PySR)**.
